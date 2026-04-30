@@ -301,7 +301,7 @@ function renderCarCards() {
           </div>
           <div class="flex gap-2">
             <button onclick="openDetail('${id}')" class="flex-1 btn-red text-white text-[9px] font-bold tracking-widest uppercase px-3 py-2.5 rounded-xl text-center">Detail</button>
-            <a href="https://wa.me/6281234567890?text=Halo%20AutoPrime%2C%20saya%20tertarik%20dengan%20${encodeURIComponent(car.name)}" target="_blank" class="flex-1 bg-emerald-500 text-white text-[9px] font-bold tracking-widest uppercase px-3 py-2.5 rounded-xl flex items-center justify-center gap-1.5 hover:bg-emerald-600 transition-all shadow-sm">
+            <a href="https://wa.me/6289662524542?text=Halo%20AutoPrime%2C%20saya%20tertarik%20dengan%20${encodeURIComponent(car.name)}" target="_blank" class="flex-1 bg-emerald-500 text-white text-[9px] font-bold tracking-widest uppercase px-3 py-2.5 rounded-xl flex items-center justify-center gap-1.5 hover:bg-emerald-600 transition-all shadow-sm">
               <iconify-icon icon="mdi:whatsapp" class="text-sm"></iconify-icon>WhatsApp
             </a>
           </div>
@@ -363,7 +363,7 @@ function openDetail(carId) {
   document.getElementById("detail-color-name").textContent = car.colors[0].name;
 
   // WA Links
-  const waUrl = `https://wa.me/6281234567890?text=Halo%20AutoPrime%2C%20saya%20tertarik%20dengan%20${encodeURIComponent(car.name)}`;
+  const waUrl = `https://wa.me/6289662524542?text=Halo%20AutoPrime%2C%20saya%20tertarik%20dengan%20${encodeURIComponent(car.name)}`;
   document.getElementById("detail-wa-top").href = waUrl;
   document.getElementById("detail-wa-bottom").href = waUrl;
 
